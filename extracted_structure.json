@@ -1,0 +1,51 @@
+[
+    {
+        "PracticeText":  "Practice Text",
+        "HelpText":  "Help Text",
+        "Domain":  null,
+        "MILLevel":  null,
+        "PracticeID":  null
+    },
+    {
+        "PracticeText":  "IT and OT assets that are important to the delivery of the function are inventoried, at least in an ad hoc manner",
+        "HelpText":  "Assets derive their value and importance through their association with the aspects of the function\u0027s operations that they support. Identifying and inventorying high-value IT and OT assets helps enable selection and application of appropriate controls. At MIL1, the inventory may be produced in an ad hoc manner. Organizations should consider the different kinds of IT and OT assets that may be within the scope of the self-evaluation, such as:\r\n· virtualized assets\r\n· regulated assets\r\n· assets managed by a third party\r\n· software\r\n· bring your own device (BYOD) assets\r\n· cloud assets (public, hybrid, or private service, software as a service, platform as a service, and infrastructure as a service, etc.)\r\n· mobile assets\r\n· field assets\r\n· assets connected through different networks or communications technologies (e.g., telephone modem, cellular)\r\n· network and communications assets\r\n· backup, spare, and redundant assets, including dormant virtualized assets\r\n· non-operational assets, assets undergoing repair, assets undergoing maintenance\r\n· assets reliant on specific infrastructure such as wireless networks, positioning navigation and timing services, and the Global Position System\r\n· assets that may be considered to be part of the Internet of things or industrial Internet of things\r\n· assets that have the potential to be untracked, unclaimed, or otherwise overlooked, such as legacy assets, communications equipment, and assets supporting multiple groups\r\nAn inventory is not meant to imply that a single list is required; multiple repositories, documents, or systems may be used to accomplish this practice. Where appropriate, however, organizations should consider whether inventories may be consolidated to avoid potential risks related to managing multiple repositories.\r\n",
+        "Domain":  "ASSET",
+        "MILLevel":  null,
+        "PracticeID":  null
+    },
+    {
+        "PracticeText":  "The IT and OT asset inventory includes assets within the function that may be leveraged to achieve a threat objective",
+        "HelpText":  "\r\nRelated Practices",
+        "Domain":  "ASSET",
+        "MILLevel":  null,
+        "PracticeID":  null
+    },
+    {
+        "PracticeText":  "Inventoried IT and OT assets are prioritized based on defined criteria that include importance to the delivery of the function",
+        "HelpText":  "\r\n· ",
+        "Domain":  "ASSET",
+        "MILLevel":  null,
+        "PracticeID":  null
+    },
+    {
+        "PracticeText":  "Prioritization criteria include consideration of the degree to which an asset within the function may be leveraged to achieve a threat objective",
+        "HelpText":  "Progression",
+        "Domain":  "ASSET",
+        "MILLevel":  null,
+        "PracticeID":  null
+    },
+    {
+        "PracticeText":  "The IT and OT inventory includes attributes that support cybersecurity activities (for example, location, asset priority, asset owner, operating system, and firmware versions)",
+        "HelpText":  ": This practice is part of a practice progression. Practice progressions are groups of related practices that represent increasingly complete or more advanced implementations of an activity. The practices in this progression include: ASSET-1a, ASSET-1b, ASSET-1f, ASSET-1g.",
+        "Domain":  "ASSET",
+        "MILLevel":  null,
+        "PracticeID":  null
+    },
+    {
+        "PracticeText":  "The IT and OT asset inventory is complete (the inventory includes all assets within the function)",
+        "HelpText":  "Assets within the function are those that the organization considers as the potential target of the tactics or goals of a threat actor. When considering assets that should be given this designation it is helpful to consider assets that a threat actor might use to accomplish their end-goal, such as \r\n· public-facing assets that may serve as an initial access point \r\n· individual assets that would allow lateral movement within an organization’s network\r\n· assets with administrative rights that would enable privilege escalation\r\nNote that identification of this set of assets should be based on an assessment of risk and could be informed by an understanding of the organization’s exposure to threats and vulnerabilities, to the extent that these are known.\r\n\r\nA threat objective describes the potential action or tactic of a threat actor to achieve a particular outcome or goal by leveraging the assets within the function. The outcome or goal of the threat objective is to negatively impact the organization. Threat objective examples may include data manipulation, IP Theft, damage to property, denial of control, loss of safety, or operational outage. \r\nA threat profile for an asset may include one or more threat objectives which may change over time or in different situations. \r\nThreat objectives are contextual to the organization and the assets within the function. For example, an organization that does not process confidential data may not be concerned about data theft but may be very concerned about an incident that causes an operational outage. Additionally, threat actors may leverage multiple tactics or techniques like those defined in the MITRE ATT\u0026amp;CK frameworks (for Enterprise or Industrial Control Systems) to achieve their goals. \r\nKnowledge of potential threat actors, their threat objectives, and the tools and tactics they may use to achieve their goals should inform the identification of assets within the function.\r\n\r\n",
+        "Domain":  "ASSET",
+        "MILLevel":  null,
+        "PracticeID":  null
+    }
+]
